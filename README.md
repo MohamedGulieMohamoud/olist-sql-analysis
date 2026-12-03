@@ -172,7 +172,7 @@ olist-sql-analysis/
 
 ## Author
 
-**Mohamed Gulie Mohamud**, aspiring data analyst (SQL, Excel, Power BI, Python), Mogadishu, Somalia
+**Mohamed Guliye Mohamud**, aspiring data analyst (SQL, Excel, Power BI, Python), Mogadishu, Somalia
 
 - Portfolio: [mohamedguliemohamoud.github.io](https://mohamedguliemohamoud.github.io)
 - GitHub: [MohamedGulieMohamoud](https://github.com/MohamedGulieMohamoud)
